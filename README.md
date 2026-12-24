@@ -1,0 +1,2 @@
+# dice.vip
+By yaser
